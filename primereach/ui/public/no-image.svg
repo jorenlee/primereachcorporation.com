@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <rect width="240" height="240" fill="#fafafa"/>
+  <g fill="#cecece">
+    <path fill-rule="evenodd" d="M35 36h170v110H35zm7 7v96h156V43z"/>
+    <circle cx="143" cy="66" r="10"/>
+    <path d="m48 130 29-48 37 40 22-25 21 21 21-31 14 24v19z"/>
+  </g>
+  <g fill="#999" font-family="Arial,sans-serif" font-weight="700" text-anchor="middle">
+    <text x="120" y="181" font-size="20">NO IMAGE</text>
+    <text x="120" y="207" font-size="20">AVAILABLE</text>
+  </g>
+</svg>

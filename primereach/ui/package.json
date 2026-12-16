@@ -1,0 +1,23 @@
+{
+  "name": "nuxt-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "test:auth": "node --test tests/auth.test.mjs",
+    "test:inventory": "node --test tests/inventory.test.mjs",
+    "test:roles": "node --test tests/roles.test.mjs"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "h3": "1.15.11",
+    "nuxt": "^3.21.11",
+    "tailwindcss": "^4.3.5",
+    "vue": "^3.5.40",
+    "vue-router": "^5.2.0"
+  }
+}
